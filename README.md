@@ -74,3 +74,36 @@ Each box is directed to a specific conveyor (Left, Middle, or Right) based on it
   - Incremented based on the conveyor the box exits from.
 
 ---
+
+## 🖥️ Project Snapshots
+
+### 🧱 Siemens TIA Portal View
+<p align="center">
+  <img src="images/img04.png" width="45%" />
+  <img src="images/img05.png" width="45%" />
+</p>
+<p align="center">
+  <img src="images/img06.png" width="45%" />
+</p>
+
+---
+
+### 🧩 Factory IO Simulation Environment
+<p align="center">
+  <img src="images/img01.png" width="45%" />
+  <img src="images/img02.png" width="45%" />
+</p>
+<p align="center">
+  <img src="images/img03.png" width="45%" />
+</p>
+
+---
+
+## 🧾 Author
+
+**Changeethan Sujinthan**  
+Undergraduate – Electrical Engineering  
+University of Moratuwa  
+🔗 [LinkedIn](https://www.linkedin.com/in/changeethan-sujinthan-7069a7327/)  
+
+---
