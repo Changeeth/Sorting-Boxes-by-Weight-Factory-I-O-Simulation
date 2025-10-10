@@ -111,5 +111,3 @@ Watch the full system demonstration on YouTube 👇
 Undergraduate – Electrical Engineering  
 University of Moratuwa  
 🔗 [LinkedIn](https://www.linkedin.com/in/changeethan-sujinthan-7069a7327/)  
-
----
