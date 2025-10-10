@@ -79,22 +79,22 @@ Each box is directed to a specific conveyor (Left, Middle, or Right) based on it
 
 ### 🧱 Siemens TIA Portal View
 <p align="center">
-  <img src="images/img04.png" width="45%" />
-  <img src="images/img05.png" width="45%" />
+  <img src="images/img01.png" width="45%" />
+  <img src="images/img02.png" width="45%" />
 </p>
 <p align="center">
-  <img src="images/img06.png" width="45%" />
+  <img src="images/img03.png" width="45%" />
 </p>
 
 ---
 
 ### 🧩 Factory IO Simulation Environment
 <p align="center">
-  <img src="images/img01.png" width="45%" />
-  <img src="images/img02.png" width="45%" />
+  <img src="images/img04.png" width="45%" />
+  <img src="images/img05.png" width="45%" />
 </p>
 <p align="center">
-  <img src="images/img03.png" width="45%" />
+  <img src="images/img06.png" width="45%" />
 </p>
 
 ---
