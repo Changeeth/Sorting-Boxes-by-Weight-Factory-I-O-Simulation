@@ -86,8 +86,6 @@ Each box is directed to a specific conveyor (Left, Middle, or Right) based on it
   <img src="images/img03.png" width="45%" />
 </p>
 
----
-
 ### 🧩 Factory IO Simulation Environment
 <p align="center">
   <img src="images/img04.png" width="45%" />
