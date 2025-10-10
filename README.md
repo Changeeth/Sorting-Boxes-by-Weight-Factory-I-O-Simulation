@@ -101,7 +101,7 @@ Each box is directed to a specific conveyor (Left, Middle, or Right) based on it
 
 Watch the full system demonstration on YouTube 👇  
 
-[![YouTube Demo](https://youtu.be/Dy4Iioz8vZ8)]
+[![YouTube Demo](https://img.shields.io/badge/🎬%20Watch%20Project%20Demo-red?style=for-the-badge)](https://youtu.be/Dy4Iioz8vZ8)
 
 ---
 
